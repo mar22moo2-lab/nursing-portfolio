@@ -3,23 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>오은영 | 예비 간호사 포트폴리오</title>
-    <meta name="description" content="차분함과 신뢰를 바탕으로 성장하는 혜전대학교 간호학과 예비 간호사 오은영의 AI 활용 포트폴리오입니다.">
+    <title>널싱포트폴리오 | 오은영</title>
+    <meta name="description" content="혜전대학교 간호학과 예비 간호사 오은영의 널싱포트폴리오입니다.">
     <style>
         :root {
-            --primary: #4E5E43;
-            --primary-dark: #38452F;
-            --primary-soft: #E9EFE3;
-            --secondary: #F4F1E1;
-            --surface: #FAF8F0;
+            --primary: #4B5C40;
+            --primary-dark: #2F3B28;
+            --primary-soft: #ECF1E6;
+            --cream: #F5F2E4;
+            --surface: #FAF8F2;
             --white: #FFFFFF;
-            --accent: #A99374;
-            --text: #242B20;
-            --text-muted: #5A6454;
-            --border: #E2DEC9;
-            --shadow-sm: 0 4px 14px rgba(46, 58, 38, 0.06);
-            --shadow-md: 0 12px 28px rgba(46, 58, 38, 0.10);
-            --radius: 18px;
+            --text: #22291E;
+            --text-muted: #5F685A;
+            --border: #E5E1CE;
+            --radius: 16px;
         }
 
         * {
@@ -30,16 +27,17 @@
 
         html {
             scroll-behavior: smooth;
-            scroll-padding-top: 78px;
+            scroll-padding-top: 76px;
         }
 
         body {
             font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
-            line-height: 1.68;
+            line-height: 1.7;
             color: var(--text);
             background-color: var(--surface);
             word-break: keep-all;
             overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
         }
 
         img, video {
@@ -54,9 +52,9 @@
 
         .container {
             width: 100%;
-            max-width: 1080px;
+            max-width: 1040px;
             margin: 0 auto;
-            padding: 0 20px;
+            padding: 0 24px;
         }
 
         /* Navigation */
@@ -64,8 +62,8 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            background: rgba(250, 248, 240, 0.94);
-            backdrop-filter: blur(10px);
+            background: rgba(250, 248, 242, 0.92);
+            backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--border);
         }
 
@@ -81,17 +79,17 @@
             align-items: center;
             gap: 10px;
             font-weight: 800;
-            font-size: 1.08rem;
+            font-size: 1.05rem;
             color: var(--primary-dark);
             letter-spacing: -0.02em;
         }
 
-        .nav-brand-dot {
-            width: 30px;
-            height: 30px;
+        .nav-mark {
+            width: 28px;
+            height: 28px;
             border-radius: 50%;
             background: var(--primary);
-            color: var(--secondary);
+            color: var(--cream);
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -101,15 +99,15 @@
         .nav-links {
             display: flex;
             align-items: center;
-            gap: 6px;
+            gap: 4px;
             list-style: none;
         }
 
         .nav-links a {
             display: inline-block;
-            padding: 8px 14px;
+            padding: 7px 14px;
             border-radius: 999px;
-            font-size: 0.94rem;
+            font-size: 0.92rem;
             font-weight: 600;
             color: var(--text-muted);
             transition: background-color 0.2s ease, color 0.2s ease;
@@ -135,284 +133,241 @@
             cursor: pointer;
         }
 
-        /* Hero / Header */
+        /* Header / Hero */
         header.hero {
-            background: linear-gradient(145deg, var(--primary) 0%, var(--primary-dark) 100%);
-            color: var(--white);
-            padding: 72px 0 68px;
-            position: relative;
-            overflow: hidden;
-        }
-
-        header.hero::before {
-            content: "";
-            position: absolute;
-            width: 420px;
-            height: 420px;
-            border-radius: 50%;
-            background: radial-gradient(circle, rgba(244, 241, 225, 0.14) 0%, rgba(244, 241, 225, 0) 70%);
-            top: -120px;
-            right: -90px;
-            pointer-events: none;
+            background: var(--cream);
+            border-bottom: 1px solid var(--border);
+            padding: 76px 0 72px;
         }
 
         .hero-grid {
             display: grid;
-            grid-template-columns: 1.3fr 0.7fr;
-            gap: 36px;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 48px;
             align-items: center;
         }
 
-        .hero-badge {
+        .hero-kicker {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: rgba(244, 241, 225, 0.16);
-            border: 1px solid rgba(244, 241, 225, 0.34);
-            color: var(--secondary);
-            padding: 6px 14px;
-            border-radius: 999px;
             font-size: 0.88rem;
-            font-weight: 600;
-            margin-bottom: 18px;
+            font-weight: 700;
+            color: var(--primary);
+            letter-spacing: -0.01em;
+            margin-bottom: 14px;
+        }
+
+        .hero-kicker::before {
+            content: "";
+            width: 22px;
+            height: 2px;
+            background: var(--primary);
+            border-radius: 2px;
         }
 
         .hero h1 {
-            font-size: 2.7rem;
-            line-height: 1.2;
+            font-size: 2.9rem;
+            line-height: 1.16;
             font-weight: 800;
             letter-spacing: -0.03em;
-            margin-bottom: 14px;
-            color: var(--white);
+            color: var(--primary-dark);
+            margin-bottom: 16px;
         }
 
         .hero-subtitle {
-            font-size: 1.2rem;
-            color: var(--secondary);
-            font-weight: 500;
-            margin-bottom: 24px;
+            font-size: 1.15rem;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            max-width: 460px;
         }
 
         .hero-actions {
             display: flex;
             flex-wrap: wrap;
             gap: 12px;
-            margin-bottom: 26px;
         }
 
         .btn {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 8px;
-            padding: 12px 22px;
-            border-radius: 12px;
+            padding: 12px 24px;
+            border-radius: 999px;
             font-weight: 700;
-            font-size: 0.96rem;
-            transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+            font-size: 0.94rem;
+            transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
             cursor: pointer;
-            border: none;
+            border: 1px solid transparent;
         }
 
         .btn-primary {
-            background: var(--secondary);
-            color: var(--primary-dark);
-            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+            background: var(--primary);
+            color: var(--white);
         }
 
         .btn-primary:hover {
-            background: #FFFDF4;
-            transform: translateY(-2px);
+            background: var(--primary-dark);
+            transform: translateY(-1px);
         }
 
-        .btn-outline {
-            background: rgba(255, 255, 255, 0.10);
-            color: var(--white);
-            border: 1px solid rgba(244, 241, 225, 0.45);
+        .btn-ghost {
+            background: var(--white);
+            color: var(--primary-dark);
+            border-color: var(--border);
         }
 
-        .btn-outline:hover {
-            background: rgba(255, 255, 255, 0.18);
-            transform: translateY(-2px);
+        .btn-ghost:hover {
+            border-color: var(--primary);
+            transform: translateY(-1px);
         }
 
-        .hero-meta {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            font-size: 0.86rem;
-            color: rgba(244, 241, 225, 0.9);
+        .hero-emblem {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 14px;
+            box-shadow: 0 12px 30px rgba(47, 59, 40, 0.08);
         }
 
-        .hero-meta span {
-            background: rgba(0, 0, 0, 0.16);
-            padding: 5px 12px;
-            border-radius: 8px;
-        }
-
-        .hero-crest-card {
-            background: rgba(255, 255, 255, 0.10);
-            border: 1px solid rgba(244, 241, 225, 0.28);
-            border-radius: 22px;
-            padding: 18px;
-            text-align: center;
-            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.18);
-        }
-
-        .hero-crest-card img {
+        .hero-emblem img {
             width: 100%;
-            border-radius: 14px;
-            margin-bottom: 12px;
-        }
-
-        .hero-crest-caption {
-            font-size: 0.86rem;
-            color: var(--secondary);
-            opacity: 0.92;
+            border-radius: 12px;
+            cursor: zoom-in;
         }
 
         /* Section Base */
-        main {
-            padding: 36px 0 56px;
+        section.block {
+            padding: 72px 0;
         }
 
-        section.block {
-            padding: 56px 0;
+        section.block.alt {
+            background: var(--white);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
         }
 
         .section-head {
-            text-align: center;
             margin-bottom: 36px;
         }
 
-        .section-eyebrow {
-            display: inline-block;
-            font-size: 0.8rem;
-            font-weight: 800;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            color: var(--primary);
-            background: var(--primary-soft);
-            padding: 4px 12px;
-            border-radius: 999px;
-            margin-bottom: 10px;
+        .section-head.center {
+            text-align: center;
         }
 
-        .section-title {
-            font-size: 1.95rem;
+        .section-label {
+            display: block;
+            font-size: 0.78rem;
             font-weight: 800;
-            color: var(--text);
-            letter-spacing: -0.02em;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--primary);
             margin-bottom: 8px;
         }
 
-        .section-desc {
-            font-size: 0.98rem;
-            color: var(--text-muted);
-            max-width: 620px;
-            margin: 0 auto;
+        .section-title {
+            font-size: 1.85rem;
+            font-weight: 800;
+            color: var(--text);
+            letter-spacing: -0.025em;
+            margin-bottom: 6px;
         }
 
-        /* About Section */
+        .section-desc {
+            font-size: 0.96rem;
+            color: var(--text-muted);
+        }
+
+        /* About */
         .about-grid {
             display: grid;
             grid-template-columns: 1.25fr 0.95fr;
-            gap: 24px;
-            align-items: stretch;
+            gap: 28px;
+            align-items: start;
         }
 
-        .card {
+        .about-story {
             background: var(--white);
             border: 1px solid var(--border);
             border-radius: var(--radius);
-            padding: 28px;
-            box-shadow: var(--shadow-sm);
+            padding: 32px;
         }
 
         .about-story p {
-            color: var(--text);
             font-size: 1.02rem;
-            margin-bottom: 14px;
+            color: var(--text);
+            margin-bottom: 16px;
         }
 
-        .about-story p:last-child {
+        .about-story p:last-of-type {
             margin-bottom: 0;
         }
 
-        .about-highlight {
-            margin-top: 18px;
-            padding: 16px 18px;
-            background: var(--secondary);
-            border-left: 4px solid var(--primary);
-            border-radius: 10px;
-            font-size: 0.95rem;
+        .about-quote {
+            margin-top: 22px;
+            padding-top: 18px;
+            border-top: 1px solid var(--border);
+            font-size: 0.96rem;
+            font-weight: 700;
             color: var(--primary-dark);
-            font-weight: 600;
         }
 
-        .taste-group {
+        .taste-panel {
             display: flex;
             flex-direction: column;
-            gap: 18px;
+            gap: 14px;
         }
 
-        .taste-box {
-            background: var(--surface);
+        .taste-card {
+            background: var(--white);
             border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 18px 20px;
+            border-radius: var(--radius);
+            padding: 20px 22px;
         }
 
-        .taste-box h3 {
-            font-size: 1.02rem;
-            color: var(--primary-dark);
+        .taste-card h3 {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--primary);
             margin-bottom: 10px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
         }
 
-        .tag-list {
+        .pill-list {
             display: flex;
             flex-wrap: wrap;
             gap: 8px;
             list-style: none;
         }
 
-        .tag-list li {
-            background: var(--white);
+        .pill-list li {
+            background: var(--surface);
             border: 1px solid var(--border);
-            color: var(--text);
-            padding: 6px 12px;
+            padding: 5px 12px;
             border-radius: 999px;
-            font-size: 0.9rem;
-            font-weight: 500;
+            font-size: 0.88rem;
+            color: var(--text);
         }
 
-        /* Strengths & Goals (Nursing Major Focus) */
-        .nursing-band {
-            background: var(--secondary);
-            border-top: 1px solid var(--border);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .strengths-grid {
+        /* Strengths & Goals */
+        .three-col {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 18px;
-            margin-bottom: 28px;
+        }
+
+        .three-col + .three-col {
+            margin-top: 20px;
         }
 
         .strength-card {
-            background: var(--white);
+            background: var(--surface);
             border: 1px solid var(--border);
             border-radius: var(--radius);
             padding: 24px;
-            box-shadow: var(--shadow-sm);
         }
 
-        .strength-num {
-            font-size: 0.85rem;
+        .strength-index {
+            font-size: 0.8rem;
             font-weight: 800;
             color: var(--primary);
             letter-spacing: 0.08em;
@@ -420,44 +375,36 @@
         }
 
         .strength-card h3 {
-            font-size: 1.25rem;
+            font-size: 1.18rem;
             color: var(--primary-dark);
-            margin-bottom: 8px;
+            margin-bottom: 6px;
         }
 
         .strength-card p {
-            font-size: 0.95rem;
+            font-size: 0.93rem;
             color: var(--text-muted);
-        }
-
-        .goals-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 18px;
         }
 
         .goal-card {
             background: var(--white);
             border: 1px solid var(--border);
-            border-top: 4px solid var(--primary);
-            border-radius: 14px;
-            padding: 22px;
-            box-shadow: var(--shadow-sm);
+            border-radius: var(--radius);
+            padding: 24px;
         }
 
-        .goal-term {
+        .goal-badge {
             display: inline-block;
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             font-weight: 700;
-            color: var(--white);
-            background: var(--primary);
+            color: var(--primary-dark);
+            background: var(--primary-soft);
             padding: 3px 10px;
             border-radius: 999px;
             margin-bottom: 10px;
         }
 
         .goal-card h3 {
-            font-size: 1.12rem;
+            font-size: 1.08rem;
             margin-bottom: 10px;
             color: var(--text);
         }
@@ -465,29 +412,29 @@
         .goal-card ul {
             padding-left: 18px;
             color: var(--text-muted);
-            font-size: 0.92rem;
+            font-size: 0.91rem;
         }
 
         .goal-card li {
             margin-bottom: 4px;
         }
 
-        /* Projects Gallery */
+        /* Works Gallery */
         .filter-bar {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
             gap: 8px;
-            margin-bottom: 28px;
+            margin-bottom: 30px;
         }
 
         .filter-btn {
             background: var(--white);
             border: 1px solid var(--border);
             color: var(--text-muted);
-            padding: 8px 16px;
+            padding: 8px 18px;
             border-radius: 999px;
-            font-size: 0.9rem;
+            font-size: 0.89rem;
             font-weight: 600;
             cursor: pointer;
             transition: all 0.2s ease;
@@ -510,45 +457,44 @@
             gap: 24px;
         }
 
-        .project-card {
+        .work-card {
             background: var(--white);
             border: 1px solid var(--border);
             border-radius: var(--radius);
             overflow: hidden;
-            box-shadow: var(--shadow-sm);
             display: flex;
             flex-direction: column;
-            transition: transform 0.22s ease, box-shadow 0.22s ease;
+            transition: border-color 0.2s ease, transform 0.2s ease;
         }
 
-        .project-card:hover {
-            transform: translateY(-4px);
-            box-shadow: var(--shadow-md);
+        .work-card:hover {
+            border-color: #C4CEB8;
+            transform: translateY(-3px);
         }
 
-        .project-card.featured {
+        .work-card.featured {
             grid-column: span 2;
             display: grid;
-            grid-template-columns: 0.95fr 1.05fr;
+            grid-template-columns: 0.92fr 1.08fr;
             align-items: center;
         }
 
-        .project-card.hidden {
+        .work-card.hidden {
             display: none;
         }
 
-        .project-media {
+        .work-media {
             position: relative;
-            background: var(--secondary);
+            background: var(--cream);
             aspect-ratio: 16 / 10;
-            overflow: hidden;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 12px;
+            padding: 14px;
+            overflow: hidden;
         }
 
-        .project-media img {
+        .work-media img {
             width: 100%;
             height: 100%;
             object-fit: contain;
@@ -557,112 +503,108 @@
             transition: transform 0.25s ease;
         }
 
-        .project-media img:hover {
+        .work-media img:hover {
             transform: scale(1.02);
         }
 
-        .project-media.video-box {
+        .work-media.video-box {
             aspect-ratio: auto;
             min-height: 360px;
-            background: #1B2418;
+            background: #1C2318;
             padding: 16px;
         }
 
-        .project-media.video-box video {
+        .work-media.video-box video {
             width: 100%;
             max-height: 430px;
-            border-radius: 12px;
+            border-radius: 10px;
             background: #000;
         }
 
-        .zoom-hint {
+        .zoom-btn {
             position: absolute;
             right: 16px;
             bottom: 16px;
-            background: rgba(36, 43, 32, 0.78);
+            background: rgba(34, 41, 30, 0.75);
             color: var(--white);
-            font-size: 0.78rem;
+            font-size: 0.76rem;
             font-weight: 600;
-            padding: 5px 10px;
+            padding: 5px 11px;
             border-radius: 999px;
             border: none;
             cursor: pointer;
         }
 
-        .project-body {
-            padding: 24px;
+        .work-body {
+            padding: 24px 26px;
             display: flex;
             flex-direction: column;
             gap: 10px;
             flex: 1;
         }
 
-        .project-badges {
+        .work-tags {
             display: flex;
             flex-wrap: wrap;
-            gap: 8px;
+            gap: 6px;
         }
 
-        .badge {
-            font-size: 0.78rem;
+        .tag {
+            font-size: 0.77rem;
             font-weight: 700;
-            padding: 4px 10px;
+            padding: 3px 10px;
             border-radius: 999px;
         }
 
-        .badge-cat {
+        .tag-cat {
             background: var(--primary-soft);
             color: var(--primary-dark);
         }
 
-        .badge-ai {
-            background: var(--secondary);
-            color: #69573B;
-            border: 1px solid #DDD4B8;
+        .tag-tool {
+            background: var(--cream);
+            color: #6B5B40;
+            border: 1px solid #DFD7BE;
         }
 
-        .project-body h3 {
-            font-size: 1.24rem;
+        .work-body h3 {
+            font-size: 1.2rem;
             color: var(--text);
-            line-height: 1.35;
+            letter-spacing: -0.015em;
         }
 
-        .project-body p {
-            font-size: 0.95rem;
+        .work-body p {
+            font-size: 0.94rem;
             color: var(--text-muted);
         }
 
-        .project-note {
+        .work-credit {
             margin-top: auto;
             padding-top: 10px;
-            border-top: 1px dashed var(--border);
-            font-size: 0.85rem;
+            border-top: 1px solid var(--surface);
+            font-size: 0.84rem;
             color: var(--primary);
             font-weight: 600;
         }
 
-        /* Skills Section */
+        /* Skills */
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 24px;
         }
 
-        .skill-card {
-            background: var(--white);
+        .skill-box {
+            background: var(--surface);
             border: 1px solid var(--border);
             border-radius: var(--radius);
             padding: 28px;
-            box-shadow: var(--shadow-sm);
         }
 
-        .skill-card h3 {
-            font-size: 1.25rem;
+        .skill-box h3 {
+            font-size: 1.15rem;
             color: var(--primary-dark);
             margin-bottom: 16px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
         }
 
         .skill-list {
@@ -673,51 +615,51 @@
         }
 
         .skill-list li {
-            background: var(--surface);
+            background: var(--white);
             border: 1px solid var(--border);
             border-radius: 12px;
-            padding: 12px 16px;
-            font-size: 0.95rem;
+            padding: 13px 16px;
         }
 
         .skill-list strong {
             display: block;
+            font-size: 0.95rem;
             color: var(--text);
             margin-bottom: 2px;
         }
 
         .skill-list span {
+            font-size: 0.87rem;
             color: var(--text-muted);
-            font-size: 0.88rem;
         }
 
         /* Footer / Contact */
         footer.contact {
             background: var(--primary-dark);
-            color: var(--secondary);
-            padding: 60px 0 42px;
-            margin-top: 24px;
+            color: var(--cream);
+            padding: 56px 0 42px;
         }
 
-        .contact-wrap {
+        .contact-inner {
             text-align: center;
-            max-width: 720px;
+            max-width: 640px;
             margin: 0 auto;
         }
 
-        .contact-wrap h2 {
-            font-size: 1.9rem;
+        .contact-inner h2 {
+            font-size: 1.75rem;
             color: var(--white);
-            margin-bottom: 12px;
+            margin-bottom: 10px;
+            letter-spacing: -0.02em;
         }
 
         .contact-lead {
-            font-size: 1.02rem;
-            color: rgba(244, 241, 225, 0.9);
-            margin-bottom: 24px;
+            font-size: 0.98rem;
+            color: rgba(245, 242, 228, 0.88);
+            margin-bottom: 22px;
         }
 
-        .contact-chips {
+        .contact-meta {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
@@ -725,46 +667,38 @@
             margin-bottom: 28px;
         }
 
-        .contact-chip {
-            background: rgba(244, 241, 225, 0.12);
-            border: 1px solid rgba(244, 241, 225, 0.28);
+        .contact-meta span {
+            background: rgba(245, 242, 228, 0.10);
+            border: 1px solid rgba(245, 242, 228, 0.22);
             color: var(--white);
-            padding: 8px 16px;
+            padding: 7px 15px;
             border-radius: 999px;
-            font-size: 0.92rem;
-            font-weight: 500;
+            font-size: 0.88rem;
         }
 
-        .ai-notice {
-            background: rgba(0, 0, 0, 0.22);
-            border: 1px solid rgba(244, 241, 225, 0.24);
-            border-radius: 14px;
-            padding: 16px 20px;
-            font-size: 0.92rem;
-            color: var(--secondary);
-            margin-bottom: 22px;
+        .footer-divider {
+            height: 1px;
+            background: rgba(245, 242, 228, 0.16);
+            margin: 0 auto 20px;
+            max-width: 520px;
         }
 
-        .ai-notice strong {
-            color: var(--white);
-        }
-
-        .source-note {
-            font-size: 0.84rem;
-            color: rgba(244, 241, 225, 0.78);
-            margin-bottom: 10px;
+        .ai-credit {
+            font-size: 0.86rem;
+            color: rgba(245, 242, 228, 0.86);
+            margin-bottom: 8px;
         }
 
         .copyright {
-            font-size: 0.84rem;
-            color: rgba(244, 241, 225, 0.65);
+            font-size: 0.82rem;
+            color: rgba(245, 242, 228, 0.62);
         }
 
-        /* Lightbox Modal */
+        /* Lightbox */
         .lightbox {
             position: fixed;
             inset: 0;
-            background: rgba(20, 26, 17, 0.86);
+            background: rgba(22, 28, 19, 0.86);
             display: none;
             align-items: center;
             justify-content: center;
@@ -783,7 +717,7 @@
             background: var(--white);
             border-radius: 16px;
             padding: 14px;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+            box-shadow: 0 24px 56px rgba(0, 0, 0, 0.42);
         }
 
         .lightbox-inner img {
@@ -824,20 +758,19 @@
         @media (max-width: 860px) {
             .hero-grid,
             .about-grid,
-            .strengths-grid,
-            .goals-grid,
+            .three-col,
             .gallery-grid,
             .skills-grid,
-            .project-card.featured {
+            .work-card.featured {
                 grid-template-columns: 1fr;
             }
 
-            .project-card.featured {
+            .work-card.featured {
                 grid-column: span 1;
             }
 
-            .hero-crest-card {
-                max-width: 320px;
+            .hero-emblem {
+                max-width: 340px;
                 margin: 0 auto;
             }
         }
@@ -856,7 +789,7 @@
                 border-bottom: 1px solid var(--border);
                 flex-direction: column;
                 align-items: stretch;
-                padding: 12px 20px 18px;
+                padding: 12px 24px 18px;
                 gap: 6px;
                 display: none;
             }
@@ -871,26 +804,23 @@
             }
 
             header.hero {
-                padding: 48px 0 52px;
+                padding: 52px 0 48px;
             }
 
             .hero h1 {
-                font-size: 2.05rem;
-            }
-
-            .hero-subtitle {
-                font-size: 1.04rem;
+                font-size: 2.2rem;
             }
 
             section.block {
-                padding: 42px 0;
+                padding: 52px 0;
             }
 
             .section-title {
-                font-size: 1.62rem;
+                font-size: 1.58rem;
             }
 
-            .card, .skill-card {
+            .about-story,
+            .skill-box {
                 padding: 22px;
             }
         }
@@ -898,16 +828,16 @@
 </head>
 <body>
 
-    <!-- 상단 네비게이션 -->
+    <!-- 네비게이션 -->
     <nav class="navbar" aria-label="주요 메뉴">
         <div class="container nav-inner">
             <a class="nav-brand" href="#top">
-                <span class="nav-brand-dot" aria-hidden="true">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <span class="nav-mark" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M12 21s-7-4.5-9.2-9C1.1 8.5 3.3 5 6.8 5c2 0 3.5 1.1 5.2 3 1.7-1.9 3.2-3 5.2-3 3.5 0 5.7 3.5 4 7-2.2 4.5-9.2 9-9.2 9z"/>
                     </svg>
                 </span>
-                <span>오은영 · 간호학과</span>
+                <span>널싱포트폴리오</span>
             </a>
 
             <button class="nav-toggle" id="navToggle" type="button" aria-label="메뉴 열기" aria-expanded="false">
@@ -921,88 +851,74 @@
             <ul class="nav-links" id="navLinks">
                 <li><a href="#about">소개</a></li>
                 <li><a href="#vision">강점 · 목표</a></li>
-                <li><a href="#projects">작품 갤러리</a></li>
+                <li><a href="#projects">작품</a></li>
                 <li><a href="#skills">스킬</a></li>
                 <li><a href="#contact">연락처</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- 1. 헤더 (Header) -->
+    <!-- 1. 헤더 -->
     <header class="hero" id="top">
         <div class="container hero-grid">
             <div>
-                <div class="hero-badge">혜전대학교 간호학과 · 예비 간호사</div>
-                <h1>오은영 포트폴리오</h1>
-                <p class="hero-subtitle">차분함과 신뢰를 바탕으로 성장하는 예비 간호사</p>
+                <div class="hero-kicker">혜전대학교 간호학과 · 오은영</div>
+                <h1>널싱포트폴리오</h1>
+                <p class="hero-subtitle">차분함과 신뢰를 바탕으로 성장하는 예비 간호사의 기록</p>
                 <div class="hero-actions">
-                    <a class="btn btn-primary" href="#projects">AI 작품 보러가기</a>
-                    <a class="btn btn-outline" href="#about">소개 보기</a>
-                </div>
-                <div class="hero-meta">
-                    <span>AI 활용 작품 5종</span>
-                    <span>간호·환자교육 콘텐츠</span>
-                    <span>2026-2 AI의 창의적 활용</span>
+                    <a class="btn btn-primary" href="#projects">작품 보기</a>
+                    <a class="btn btn-ghost" href="#about">소개 읽기</a>
                 </div>
             </div>
 
-            <div class="hero-crest-card">
+            <div class="hero-emblem">
                 <img src="images/bi_logo.jpg" alt="혜전대학교 간호학과 BI 로고" data-zoom="혜전대학교 간호학과 BI 로고">
-                <p class="hero-crest-caption">직접 기획·제작한 혜전대학교 간호학과 BI 엠블럼</p>
             </div>
         </div>
     </header>
 
     <main>
-        <!-- 2. 소개 (About Me) -->
+        <!-- 2. 소개 -->
         <section class="block" id="about">
             <div class="container">
                 <div class="section-head">
-                    <span class="section-eyebrow">About Me</span>
-                    <h2 class="section-title">안녕하세요, 예비 간호사 오은영입니다</h2>
-                    <p class="section-desc">임상 현장에서 환자와 동료에게 든든한 믿음을 주는 간호사를 목표로 공부하고 있습니다.</p>
+                    <span class="section-label">About</span>
+                    <h2 class="section-title">안녕하세요, 오은영입니다</h2>
                 </div>
 
                 <div class="about-grid">
-                    <div class="card about-story">
+                    <div class="about-story">
                         <p>
-                            안녕하세요! <strong>혜전대학교 간호학과</strong>에서 간호학을 전공하고 있는 <strong>오은영</strong>입니다.
-                            평소 영화와 독서를 통해 다양한 사람의 이야기에 공감하는 시간을 좋아합니다.
+                            혜전대학교 간호학과에 재학하며 차분함과 신뢰를 가장 중요한 태도로 쌓아가고 있는 예비 간호사입니다.
+                            평소 영화와 독서를 좋아하며, 다양한 사람의 이야기에 공감하는 시간을 소중히 여깁니다.
                         </p>
                         <p>
-                            이번 학기 <strong>‘AI의 창의적 활용’</strong> 수업을 들으며 학과 BI 로고와 개인 명함부터,
-                            임상실습 안내 카드뉴스, 고혈압 예방 리플릿, 심폐소생술(CPR) 교육 릴스까지
-                            전공과 연결된 콘텐츠를 직접 기획하고 제작해 보았습니다.
+                            환자와 예비 간호사에게 꼭 필요한 건강 정보와 임상 수칙을 누구나 알기 쉽게 전하는 데 관심이 많습니다.
+                            전공 지식을 카드뉴스, 리플릿, 교육 영상으로 풀어내며 정확하게 소통하는 간호사를 준비하고 있습니다.
                         </p>
-                        <p>
-                            앞으로도 정확한 지식과 따뜻한 소통 능력에 디지털·AI 활용 역량을 더해,
-                            환자에게 알기 쉽게 설명하고 안전하게 돌보는 간호사로 성장하고 싶습니다.
-                        </p>
-                        <div class="about-highlight">
-                            “천천히, 정확히 — 침착한 판단과 진심 어린 소통으로 신뢰를 쌓겠습니다.”
-                        </div>
+                        <div class="about-quote">“천천히, 정확히 — 신뢰받는 간호사로 성장하겠습니다.”</div>
                     </div>
 
-                    <div class="card taste-group">
-                        <div class="taste-box">
+                    <div class="taste-panel">
+                        <div class="taste-card">
                             <h3>좋아하는 영화</h3>
-                            <ul class="tag-list">
+                            <ul class="pill-list">
                                 <li>글루미 선데이</li>
                                 <li>블랙 스완</li>
                                 <li>가타카</li>
                             </ul>
                         </div>
-                        <div class="taste-box">
+                        <div class="taste-card">
                             <h3>좋아하는 책</h3>
-                            <ul class="tag-list">
+                            <ul class="pill-list">
                                 <li>헝거게임</li>
                                 <li>작별하지 않는다</li>
                                 <li>제5도살장</li>
                             </ul>
                         </div>
-                        <div class="taste-box">
+                        <div class="taste-card">
                             <h3>관심 분야</h3>
-                            <ul class="tag-list">
+                            <ul class="pill-list">
                                 <li>임상실습 · 환자 안전</li>
                                 <li>만성질환 예방 교육</li>
                                 <li>의학용어 학습</li>
@@ -1013,240 +929,213 @@
             </div>
         </section>
 
-        <!-- 전공 연결 섹션: 강점 & 성장 목표 -->
-        <section class="block nursing-band" id="vision">
+        <!-- 강점 · 목표 -->
+        <section class="block alt" id="vision">
             <div class="container">
                 <div class="section-head">
-                    <span class="section-eyebrow">Nursing Identity</span>
-                    <h2 class="section-title">예비 간호사로서의 강점과 성장 목표</h2>
-                    <p class="section-desc">임상 현장에 필요한 태도를 기르고 단계적인 목표를 실천하고 있습니다.</p>
+                    <span class="section-label">Strengths &amp; Goals</span>
+                    <h2 class="section-title">강점과 성장 목표</h2>
                 </div>
 
-                <div class="strengths-grid">
+                <div class="three-col">
                     <article class="strength-card">
-                        <div class="strength-num">STRENGTH 01</div>
+                        <div class="strength-index">01</div>
                         <h3>차분함</h3>
-                        <p>긴장되는 상황에서도 마음을 가라앉히고 우선순위를 세워 침착하게 상황을 판단합니다.</p>
+                        <p>긴장되는 상황에서도 마음을 가라앉히고 침착하게 판단합니다.</p>
                     </article>
                     <article class="strength-card">
-                        <div class="strength-num">STRENGTH 02</div>
+                        <div class="strength-index">02</div>
                         <h3>대응력</h3>
-                        <p>예상치 못한 돌발상황에서도 당황하지 않고 배운 원칙과 절차에 따라 유연하게 대처합니다.</p>
+                        <p>예상치 못한 돌발상황에도 당황하지 않고 원칙에 따라 대처합니다.</p>
                     </article>
                     <article class="strength-card">
-                        <div class="strength-num">STRENGTH 03</div>
+                        <div class="strength-index">03</div>
                         <h3>협업능력</h3>
-                        <p>경청과 배려를 바탕으로 동기, 선배, 의료진 누구와도 원만하게 소통하며 팀워크를 맞춥니다.</p>
+                        <p>경청과 배려를 바탕으로 누구와도 원만하게 소통합니다.</p>
                     </article>
                 </div>
 
-                <div class="goals-grid">
+                <div class="three-col">
                     <article class="goal-card">
-                        <span class="goal-term">단기 목표</span>
-                        <h3>전공 기초 탄탄하게 다지기</h3>
+                        <span class="goal-badge">단기</span>
+                        <h3>전공 기초 다지기</h3>
                         <ul>
-                            <li>교안 위주 반복 학습으로 핵심 개념 숙지</li>
-                            <li>직접 요점정리 단권화 노트 작성</li>
-                            <li>동기들과 함께 스터디하며 복습</li>
+                            <li>교안 위주 반복 학습</li>
+                            <li>요점정리 단권화</li>
+                            <li>동기들과 함께 스터디</li>
                         </ul>
                     </article>
                     <article class="goal-card">
-                        <span class="goal-term">중단기 목표</span>
-                        <h3>어학 · 자격 및 의학용어 역량</h3>
+                        <span class="goal-badge">중단기</span>
+                        <h3>어학 · 자격 · 의학용어</h3>
                         <ul>
-                            <li>겨울방학 학습 계획표 작성 및 실천</li>
-                            <li>TOEIC · 한국사능력검정시험 준비</li>
-                            <li>의학용어(Medical Terminology) 꾸준히 학습</li>
+                            <li>겨울방학 학습 계획표 실천</li>
+                            <li>TOEIC · 한국사능력검정시험</li>
+                            <li>의학용어(Medical Terminology) 학습</li>
                         </ul>
                     </article>
                     <article class="goal-card">
-                        <span class="goal-term">장기 목표</span>
-                        <h3>신뢰받는 임상 전문 간호사</h3>
+                        <span class="goal-badge">장기</span>
+                        <h3>임상 전문성 개발</h3>
                         <ul>
-                            <li>상급병원 이상 임상 현장을 목표로 준비</li>
-                            <li>장기 근무하며 전문 간호 역량 개발</li>
-                            <li>팀원과 협력해 환자 안전을 지키는 간호 실현</li>
+                            <li>상급병원 이상 임상 현장 목표</li>
+                            <li>안정적인 환경에서 장기 근무</li>
+                            <li>팀원과 협력하는 전문 간호사</li>
                         </ul>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- 3. 프로젝트 갤러리 (Projects) -->
+        <!-- 3. 작품 갤러리 -->
         <section class="block" id="projects">
             <div class="container">
-                <div class="section-head">
-                    <span class="section-eyebrow">Projects</span>
-                    <h2 class="section-title">이번 학기 AI 활용 작품 갤러리</h2>
-                    <p class="section-desc">간호학과 전공과 연결해 직접 기획·제작한 결과물 5종입니다. 이미지를 누르면 크게 볼 수 있습니다.</p>
+                <div class="section-head center">
+                    <span class="section-label">Works</span>
+                    <h2 class="section-title">포트폴리오 작품</h2>
+                    <p class="section-desc">이미지를 누르면 크게 볼 수 있습니다.</p>
                 </div>
 
                 <div class="filter-bar" role="tablist" aria-label="작품 분류">
                     <button class="filter-btn active" type="button" data-filter="all">전체 (5)</button>
                     <button class="filter-btn" type="button" data-filter="branding">브랜딩 (2)</button>
                     <button class="filter-btn" type="button" data-filter="education">간호 교육 (2)</button>
-                    <button class="filter-btn" type="button" data-filter="video">영상 콘텐츠 (1)</button>
+                    <button class="filter-btn" type="button" data-filter="video">영상 (1)</button>
                 </div>
 
                 <div class="gallery-grid" id="galleryGrid">
-                    <!-- 작품 1: BI 로고 -->
-                    <article class="project-card" data-category="branding">
-                        <div class="project-media">
+                    <article class="work-card" data-category="branding">
+                        <div class="work-media">
                             <img src="images/bi_logo.jpg" alt="혜전대학교 간호학과 BI 로고" data-zoom="혜전대학교 간호학과 BI 로고">
-                            <button class="zoom-hint" type="button" data-zoom-src="images/bi_logo.jpg" data-zoom-title="혜전대학교 간호학과 BI 로고">크게 보기</button>
+                            <button class="zoom-btn" type="button" data-zoom-src="images/bi_logo.jpg" data-zoom-title="혜전대학교 간호학과 BI 로고">크게 보기</button>
                         </div>
-                        <div class="project-body">
-                            <div class="project-badges">
-                                <span class="badge badge-cat">브랜딩 · BI</span>
-                                <span class="badge badge-ai">Gemini 이미지 생성</span>
+                        <div class="work-body">
+                            <div class="work-tags">
+                                <span class="tag tag-cat">브랜딩</span>
+                                <span class="tag tag-tool">Gemini</span>
                             </div>
                             <h3>혜전대학교 간호학과 BI 로고</h3>
-                            <p>
-                                심전도 파형이 담긴 하트와 간호모, 생명을 감싸는 두 손을 올리브 그린과 크림 톤으로 조합해
-                                간호학과의 따뜻함과 전문성을 담은 브랜드 엠블럼을 제작했습니다.
-                            </p>
-                            <div class="project-note">활용 AI: Gemini — 로고 심볼 구상 및 원형 엠블럼 생성</div>
+                            <p>심전도 하트, 간호모, 두 손을 올리브 그린과 크림 톤으로 조합해 따뜻한 돌봄과 전문성을 표현한 엠블럼입니다.</p>
+                            <div class="work-credit">Gemini로 심볼과 원형 로고를 제작했습니다.</div>
                         </div>
                     </article>
 
-                    <!-- 작품 2: 개인 명함 -->
-                    <article class="project-card" data-category="branding">
-                        <div class="project-media">
-                            <img src="images/namecard.jpg" alt="혜전대학교 간호학과 오은영 예비 간호사 명함" data-zoom="예비 간호사 퍼스널 명함 (개인 연락처 비공개 처리)">
-                            <button class="zoom-hint" type="button" data-zoom-src="images/namecard.jpg" data-zoom-title="예비 간호사 퍼스널 명함 (개인 연락처 비공개 처리)">크게 보기</button>
+                    <article class="work-card" data-category="branding">
+                        <div class="work-media">
+                            <img src="images/namecard.jpg" alt="혜전대학교 간호학과 오은영 예비 간호사 명함" data-zoom="예비 간호사 명함">
+                            <button class="zoom-btn" type="button" data-zoom-src="images/namecard.jpg" data-zoom-title="예비 간호사 명함">크게 보기</button>
                         </div>
-                        <div class="project-body">
-                            <div class="project-badges">
-                                <span class="badge badge-cat">브랜딩 · 명함</span>
-                                <span class="badge badge-ai">Gemini 이미지 생성</span>
+                        <div class="work-body">
+                            <div class="work-tags">
+                                <span class="tag tag-cat">브랜딩</span>
+                                <span class="tag tag-tool">Gemini</span>
                             </div>
-                            <h3>예비 간호사 퍼스널 명함</h3>
-                            <p>
-                                ‘신뢰 받는 간호사를 꿈꾸는 오은영입니다’라는 한 줄 소개와 함께 청진기·나뭇잎 일러스트를 배치해
-                                차분하고 친근한 첫인상을 주는 개인 명함을 디자인했습니다.
-                            </p>
-                            <div class="project-note">활용 AI: Gemini — 명함 레이아웃 생성 (웹 공개용 개인 연락처 비공개 처리)</div>
+                            <h3>예비 간호사 명함</h3>
+                            <p>청진기와 보태니컬 일러스트, 따뜻한 아이보리 톤으로 신뢰감 있는 첫인상을 담아낸 개인 명함입니다.</p>
+                            <div class="work-credit">Gemini로 레이아웃과 일러스트를 제작했습니다.</div>
                         </div>
                     </article>
 
-                    <!-- 작품 3: 임상실습 카드뉴스 -->
-                    <article class="project-card" data-category="education">
-                        <div class="project-media">
-                            <img src="images/cardnews.jpg" alt="첫 임상실습 나가기 전 알아둘 5가지 카드뉴스" data-zoom="첫 임상실습 안내 카드뉴스 — 실습 나가기 전 알아둘 수칙">
-                            <button class="zoom-hint" type="button" data-zoom-src="images/cardnews.jpg" data-zoom-title="첫 임상실습 안내 카드뉴스 — 실습 나가기 전 알아둘 수칙">크게 보기</button>
+                    <article class="work-card" data-category="education">
+                        <div class="work-media">
+                            <img src="images/cardnews.jpg" alt="첫 임상실습 나가기 전 알아둘 5가지 카드뉴스" data-zoom="첫 임상실습 안내 카드뉴스">
+                            <button class="zoom-btn" type="button" data-zoom-src="images/cardnews.jpg" data-zoom-title="첫 임상실습 안내 카드뉴스">크게 보기</button>
                         </div>
-                        <div class="project-body">
-                            <div class="project-badges">
-                                <span class="badge badge-cat">간호 교육 · 카드뉴스</span>
-                                <span class="badge badge-ai">Gemini 이미지 생성</span>
+                        <div class="work-body">
+                            <div class="work-tags">
+                                <span class="tag tag-cat">간호 교육</span>
+                                <span class="tag tag-tool">Gemini</span>
                             </div>
                             <h3>첫 임상실습 안내 카드뉴스</h3>
-                            <p>
-                                첫 임상실습을 앞둔 학생들을 위해 ‘손 위생이 첫 번째’, ‘모르면 묻습니다’, ‘기록은 그 자리에서’,
-                                ‘환자 정보는 밖으로 나가지 않습니다’ 핵심 수칙을 한눈에 보는 6컷 카드뉴스로 만들었습니다.
-                            </p>
-                            <div class="project-note">활용 AI: Gemini — 임상실습 수칙 문구 구성 및 6컷 일러스트 제작</div>
+                            <p>손 위생, 질문하기, 즉시 기록, 환자 정보 보호 등 첫 임상실습 전 꼭 기억할 핵심 수칙을 6컷으로 정리했습니다.</p>
+                            <div class="work-credit">Gemini로 카드 구성과 일러스트를 제작했습니다.</div>
                         </div>
                     </article>
 
-                    <!-- 작품 4: 고혈압 리플릿 & 배너 -->
-                    <article class="project-card" data-category="education">
-                        <div class="project-media">
-                            <img src="images/leaflet.jpg" alt="고혈압 예방 관리를 위한 고혈압 당당 6수칙 3단 리플릿 및 세로 배너" data-zoom="고혈압 당당 6수칙 — 3단 리플릿 & 세로 배너">
-                            <button class="zoom-hint" type="button" data-zoom-src="images/leaflet.jpg" data-zoom-title="고혈압 당당 6수칙 — 3단 리플릿 & 세로 배너">크게 보기</button>
+                    <article class="work-card" data-category="education">
+                        <div class="work-media">
+                            <img src="images/leaflet.jpg" alt="고혈압 예방 관리를 위한 고혈압 당당 6수칙 3단 리플릿 및 세로 배너" data-zoom="고혈압 당당 6수칙 리플릿 & 배너">
+                            <button class="zoom-btn" type="button" data-zoom-src="images/leaflet.jpg" data-zoom-title="고혈압 당당 6수칙 리플릿 & 배너">크게 보기</button>
                         </div>
-                        <div class="project-body">
-                            <div class="project-badges">
-                                <span class="badge badge-cat">간호 교육 · 리플릿</span>
-                                <span class="badge badge-ai">Gemini 이미지 생성</span>
+                        <div class="work-body">
+                            <div class="work-tags">
+                                <span class="tag tag-cat">간호 교육</span>
+                                <span class="tag tag-tool">Gemini</span>
                             </div>
                             <h3>고혈압 당당 6수칙 리플릿 &amp; 배너</h3>
-                            <p>
-                                질병관리청 자료를 바탕으로 건강한 생활·올바른 식습관·꾸준한 관리 3단계 6수칙을
-                                바깥면·안쪽면 3단 리플릿과 세로 배너로 정리한 환자 교육용 캠페인 홍보물입니다.
-                            </p>
-                            <div class="project-note">활용 AI: Gemini — 환자 교육 인포그래픽 리플릿 제작 (출처: 질병관리청)</div>
+                            <p>질병관리청 자료를 바탕으로 건강한 생활·식습관·정기 검진 6수칙을 3단 리플릿과 세로 배너로 정리한 건강 교육 자료입니다.</p>
+                            <div class="work-credit">Gemini로 인포그래픽과 배너를 제작했습니다.</div>
                         </div>
                     </article>
 
-                    <!-- 작품 5: CPR 핵심 가이드 릴스 (Featured) -->
-                    <article class="project-card featured" data-category="video">
-                        <div class="project-media video-box">
+                    <article class="work-card featured" data-category="video">
+                        <div class="work-media video-box">
                             <video src="images/cpr_reels.mp4" controls playsinline preload="metadata">
                                 브라우저가 비디오 재생을 지원하지 않습니다.
                             </video>
                         </div>
-                        <div class="project-body">
-                            <div class="project-badges">
-                                <span class="badge badge-cat">10주차 과제 · 교육 릴스</span>
-                                <span class="badge badge-ai">Gemini · Vrew</span>
+                        <div class="work-body">
+                            <div class="work-tags">
+                                <span class="tag tag-cat">교육 영상</span>
+                                <span class="tag tag-tool">Gemini · Vrew</span>
                             </div>
-                            <h3>예비 간호사를 위한 심폐소생술(CPR) 핵심 가이드</h3>
+                            <h3>심폐소생술(CPR) 핵심 가이드 릴스</h3>
                             <p>
-                                임상 현장에서 당황하지 않고 시행해야 할 CPR의 핵심 절차를 2025 최신 가이드라인에 맞춰
-                                1분 57초 세로형 교육 릴스로 제작했습니다.
+                                2025 최신 심폐소생술 가이드라인에 맞춰 반응·맥박 확인, 가슴압박(분당 100~120회 · 최소 5cm),
+                                환기(30:2), 팀워크의 핵심을 1분 57초 세로 영상에 알기 쉽게 담았습니다.
                             </p>
-                            <p>
-                                반응·호흡·맥박 10초 이내 확인부터 도움 요청, 가슴압박(분당 100~120회 · 최소 5cm · 완전 이완),
-                                환기 비율(30:2 · 전문기도 확보 후 6초마다 1회), 그리고 팀워크의 중요성까지 알기 쉽게 담았습니다.
-                            </p>
-                            <div class="project-note">활용 AI: Gemini (대본·일러스트) + Vrew (AI 음성 나레이션·자막·영상 편집)</div>
+                            <div class="work-credit">Gemini로 장면을 만들고 Vrew로 음성과 자막을 편집했습니다.</div>
                         </div>
                     </article>
                 </div>
             </div>
         </section>
 
-        <!-- 4. 스킬 (Skills) -->
-        <section class="block nursing-band" id="skills">
+        <!-- 4. 스킬 -->
+        <section class="block alt" id="skills">
             <div class="container">
                 <div class="section-head">
-                    <span class="section-eyebrow">Skills</span>
-                    <h2 class="section-title">전공 역량 &amp; AI 활용 도구</h2>
-                    <p class="section-desc">간호 전공 학습과 AI 콘텐츠 제작을 함께 연결해 실무에 도움이 되는 역량을 키우고 있습니다.</p>
+                    <span class="section-label">Skills</span>
+                    <h2 class="section-title">전공 역량과 도구</h2>
                 </div>
 
                 <div class="skills-grid">
-                    <div class="skill-card">
-                        <h3>간호 · 전공 역량</h3>
+                    <div class="skill-box">
+                        <h3>간호 · 전공</h3>
                         <ul class="skill-list">
                             <li>
-                                <strong>임상실습 기본 수칙 &amp; 환자 안전</strong>
-                                <span>손 위생, 정확한 기록, 환자 개인정보 보호 원칙 실천</span>
+                                <strong>임상실습 수칙 &amp; 환자 안전</strong>
+                                <span>손 위생, 정확한 기록, 환자 정보 보호 실천</span>
                             </li>
                             <li>
-                                <strong>환자·예비간호사 교육 콘텐츠 기획</strong>
-                                <span>고혈압 예방 6수칙, CPR 핵심 가이드 등 보건 정보 시각화</span>
+                                <strong>환자 교육 콘텐츠 기획</strong>
+                                <span>고혈압 예방, CPR 가이드 등 건강 정보 시각화</span>
                             </li>
                             <li>
-                                <strong>의학용어 학습 &amp; 체계적 전공 정리</strong>
-                                <span>교안 반복 학습 및 요점정리 단권화로 기초 이론 강화</span>
+                                <strong>의학용어 &amp; 전공 기초 학습</strong>
+                                <span>교안 반복 학습과 요점정리 단권화</span>
                             </li>
                             <li>
-                                <strong>차분한 상황 대응 &amp; 팀 협업</strong>
-                                <span>돌발상황에서도 침착하게 소통하며 역할을 수행하는 태도</span>
+                                <strong>침착한 대응과 팀워크</strong>
+                                <span>돌발상황 대처 및 원만한 소통</span>
                             </li>
                         </ul>
                     </div>
 
-                    <div class="skill-card">
-                        <h3>AI 활용 도구</h3>
+                    <div class="skill-box">
+                        <h3>콘텐츠 · AI 도구</h3>
                         <ul class="skill-list">
                             <li>
-                                <strong>Gemini (기획 · 이미지 생성 · 캔버스)</strong>
-                                <span>학과 BI 로고, 명함, 카드뉴스, 3단 리플릿 제작 및 포트폴리오 웹 구성</span>
+                                <strong>Gemini</strong>
+                                <span>BI 로고, 명함, 카드뉴스, 리플릿 기획 및 이미지 생성</span>
                             </li>
                             <li>
-                                <strong>Vrew (AI 음성 · 자막 · 영상 편집)</strong>
-                                <span>간호대생을 위한 CPR 가이드 릴스 나레이션·자막·장면 편집</span>
+                                <strong>Vrew</strong>
+                                <span>교육 릴스 음성 나레이션, 자막 및 영상 편집</span>
                             </li>
                             <li>
-                                <strong>AI 프레젠테이션 &amp; 스토리텔링</strong>
-                                <span>자기소개, 강점, 목표, 버킷리스트를 시각 자료로 구조화</span>
-                            </li>
-                            <li>
-                                <strong>GitHub Pages 웹 공개</strong>
-                                <span>단일 HTML 포트폴리오 점검 및 인터넷 배포 · 유지보수</span>
+                                <strong>프레젠테이션 시각화</strong>
+                                <span>자기소개·목표·보건 교육 자료 구조화</span>
                             </li>
                         </ul>
                     </div>
@@ -1255,28 +1144,22 @@
         </section>
     </main>
 
-    <!-- 5. 연락처 & 푸터 (Contact) -->
+    <!-- 5. 연락처 & 푸터 -->
     <footer class="contact" id="contact">
-        <div class="container contact-wrap">
+        <div class="container contact-inner">
             <h2>Contact</h2>
-            <p class="contact-lead">
-                차분함과 신뢰를 바탕으로 환자와 동료 곁을 지키는 간호사로 성장하겠습니다.<br>
-                포트폴리오를 방문해 주셔서 감사합니다.
-            </p>
+            <p class="contact-lead">차분하고 신뢰받는 간호사로 성장하는 여정을 기록합니다.</p>
 
-            <div class="contact-chips">
-                <span class="contact-chip">소속 · 혜전대학교 간호학과</span>
-                <span class="contact-chip">분야 · 임상간호 · 환자 안전 교육</span>
-                <span class="contact-chip">이름 · 오은영</span>
+            <div class="contact-meta">
+                <span>혜전대학교 간호학과</span>
+                <span>오은영</span>
+                <span>임상간호 · 환자 교육</span>
             </div>
 
-            <div class="ai-notice">
-                <strong>AI 사용 표기</strong><br>
-                이 사이트의 글과 작품은 AI 도구(Gemini, Vrew 등)의 도움으로 만들고 직접 다듬었습니다.
-            </div>
+            <div class="footer-divider"></div>
 
-            <p class="source-note">고혈압 예방·관리 리플릿 내용 출처: 질병관리청 · 공개 사이트 안전을 위해 개인 전화번호·학번은 제외했습니다.</p>
-            <p class="copyright">© 2026 오은영 · 혜전대학교 간호학과 포트폴리오</p>
+            <p class="ai-credit">이 사이트의 글과 작품은 AI 도구(Gemini, Vrew 등)의 도움으로 만들고 직접 다듬었습니다.</p>
+            <p class="copyright">고혈압 예방·관리 리플릿 출처: 질병관리청 · © 2026 널싱포트폴리오</p>
         </div>
     </footer>
 
@@ -1290,7 +1173,6 @@
     </div>
 
     <script>
-        // 모바일 네비게이션 토글
         const navToggle = document.getElementById('navToggle');
         const navLinks = document.getElementById('navLinks');
 
@@ -1306,9 +1188,8 @@
             });
         });
 
-        // 작품 카테고리 필터
         const filterButtons = document.querySelectorAll('.filter-btn');
-        const projectCards = document.querySelectorAll('.project-card');
+        const workCards = document.querySelectorAll('.work-card');
 
         filterButtons.forEach(function (btn) {
             btn.addEventListener('click', function () {
@@ -1316,18 +1197,13 @@
                 filterButtons.forEach(function (b) { b.classList.remove('active'); });
                 btn.classList.add('active');
 
-                projectCards.forEach(function (card) {
+                workCards.forEach(function (card) {
                     const cat = card.getAttribute('data-category');
-                    if (target === 'all' || cat === target) {
-                        card.classList.remove('hidden');
-                    } else {
-                        card.classList.add('hidden');
-                    }
+                    card.classList.toggle('hidden', target !== 'all' && cat !== target);
                 });
             });
         });
 
-        // 이미지 크게 보기 라이트박스
         const lightbox = document.getElementById('lightbox');
         const lightboxImg = document.getElementById('lightboxImg');
         const lightboxCaption = document.getElementById('lightboxCaption');
@@ -1342,7 +1218,7 @@
 
         function closeLightbox() {
             lightbox.classList.remove('open');
-            lightboxImg.src = '';
+            lightboxImg.src = 'images/bi_logo.jpg';
         }
 
         document.querySelectorAll('img[data-zoom]').forEach(function (img) {
@@ -1359,14 +1235,10 @@
 
         lightboxClose.addEventListener('click', closeLightbox);
         lightbox.addEventListener('click', function (e) {
-            if (e.target === lightbox) {
-                closeLightbox();
-            }
+            if (e.target === lightbox) closeLightbox();
         });
         document.addEventListener('keydown', function (e) {
-            if (e.key === 'Escape' && lightbox.classList.contains('open')) {
-                closeLightbox();
-            }
+            if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
         });
     </script>
 </body>
